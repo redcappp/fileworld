@@ -1,0 +1,9 @@
+Initial release of FileWorld.
+
+- Add files from Android's file picker or share sheet.
+- Detect PDFs, documents, spreadsheets, presentations, images, archives, media, and other files.
+- Convert images to PNG.
+- Compress images to JPG.
+- Create ZIP bundles from selected files.
+- Share generated outputs with other apps.
+- Uses app-scoped storage with no broad storage permission.
